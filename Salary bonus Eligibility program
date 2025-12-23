@@ -1,0 +1,12 @@
+#include <stdio.h>
+int main() {
+    float salary;
+    printf("Enter salary: ");
+    scanf("%f", &salary);
+
+    if(salary >= 30000)
+        printf("Eligible for Bonus\n");
+    else
+        printf("Not Eligible for Bonus\n");
+    return 0;
+}
